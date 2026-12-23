@@ -76,3 +76,4 @@ Verify the backend any time with `python smoke_test.py` (runs the whole demo scr
 Synthetic data only · not clinically validated · rule thresholds are illustrative · a reassessment stores only what was measured (unmeasured fields show Not recorded) ·
 polling instead of WebSockets · no authentication/RBAC · single-process SQLite · dark mode and multilingual UI not implemented · Gemini quality depends on the model/key.
 # mediqueue
+# mediqueue
