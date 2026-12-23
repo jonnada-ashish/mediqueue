@@ -77,3 +77,4 @@ Synthetic data only · not clinically validated · rule thresholds are illustrat
 polling instead of WebSockets · no authentication/RBAC · single-process SQLite · dark mode and multilingual UI not implemented · Gemini quality depends on the model/key.
 # mediqueue
 # mediqueue
+# mediqueue
